@@ -44,3 +44,7 @@ I have list of [wikis](https://github.com/rajivkanaujia/alphaworks/wiki) that re
 4. [VLC Player config](https://github.com/rajivkanaujia/alphaworks/wiki/VLC-Player-config)
 4. [ffmpg to manipulate video files](https://github.com/rajivkanaujia/alphaworks/wiki/Using-ffmpeg)
 5. [Handy Mac Commands](https://github.com/rajivkanaujia/alphaworks/wiki/Handy-Mac-Commands)
+
+## Codex skills
+
+See the [skills guide](skills/README.md) for installation and use.
